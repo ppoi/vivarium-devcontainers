@@ -1,0 +1,11 @@
+{
+  "id": "configure",
+  "version": "1.0.0",
+  "options": {
+  },
+  "capAdd": ["AUDIT_WRITE", "NET_RAW"],
+  "containerEnv": {
+    "TZ": "Asia/Tokyo"
+  },
+  "entrypoint": "/usr/local/share/entrypoint.sh"
+}
